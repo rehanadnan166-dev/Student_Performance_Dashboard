@@ -10,7 +10,7 @@ st.set_page_config(page_title="Student Performance Dashboard", page_icon="🎓",
 st.title("🎓 Student Performance Analysis Dashboard")
 st.write("Explore how study habits, attendance, learning resources and other factors are associated with exam scores.")
 
-DATA_PATH = Path("data/StudentPerformanceFactors.csv")
+DATA_PATH = Path("StudentPerformanceFactors.csv")
 if not DATA_PATH.exists():
     st.warning("Dataset file is missing. First run: `python download_dataset.py` in the VS Code terminal.")
     st.code("python download_dataset.py\nstreamlit run app.py", language="bash")
